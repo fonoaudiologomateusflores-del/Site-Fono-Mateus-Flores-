@@ -518,3 +518,4 @@ h3 { font-size: 1.5rem; }
 .footer-logo { width: 230px; margin: 0 0 12px; }
 .mentoria-numeros strong, .event time span, .preco strong { font-weight: 600; }
 .brand-mark { width: 64px; height: auto; border-radius: 0; }
+.gag-hero { grid-template-columns: 1fr; max-width: 760px; }
