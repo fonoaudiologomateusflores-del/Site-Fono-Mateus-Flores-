@@ -19,8 +19,8 @@ Cursos e supervisões, Eventos e notícias e Artigos.
 | Fotos do consultório | `assets/consultorio-*.jpg` (galeria no fim da aba Atendimento) |
 | Cursos e eventos | `index.html`, seções `#cursos` e `#eventos` (copie um bloco para adicionar outro) |
 | Artigos (desativada) | `index.html`, dentro de `<template id="artigos-desativado">` |
-| Cores e fontes | `css/style.css`, variáveis em `:root` (azul-petróleo `#044352`, dourado `#B08D1E`, EB Garamond + Inter) |
-| Logo | `assets/logo-mateus-flores.jpg` (original), `logo-simbolo.png`, `logo-completa.png`, `favicon.png` |
+| Cores e fontes | `css/style.css`, variáveis em `:root` (verde-escuro `#1E261F`, dourado `#D3BE98`, Cormorant Garamond + Jost) |
+| Logo | `assets/logo-mateus-flores-2026.jpg` (original), `logo-simbolo-dourado.png` (cabeçalho), `logo-completa.png` (rodapé), `favicon.png` |
 
 ## Abas
 
